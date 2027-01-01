@@ -1,0 +1,22 @@
+{
+  "name": "Stark Solutions — Apps, Sites e Sistemas ERP",
+  "short_name": "Stark Solutions",
+  "description": "Tecnologia sob medida para a sua empresa crescer. Aplicativos, sites e sistemas ERP.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

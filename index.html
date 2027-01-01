@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>Stark Solutions — Apps, Sites e Sistemas ERP</title>
+    <meta name="description" content="A Stark Solutions desenvolve aplicativos, sites e sistemas ERP sob medida para empresas que querem crescer com tecnologia." />
+    <meta name="theme-color" content="#07090d" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Stark Solutions" />
+    <meta property="og:title" content="Stark Solutions — Apps, Sites e Sistemas ERP" />
+    <meta property="og:description" content="Tecnologia sob medida para a sua empresa crescer. Monte o briefing do seu projeto e envie direto pelo WhatsApp." />
+    <meta property="og:image" content="assets/og-banner.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stark Solutions — Apps, Sites e Sistemas ERP" />
+    <meta name="twitter:description" content="Tecnologia sob medida para a sua empresa crescer. Monte o briefing do seu projeto e envie direto pelo WhatsApp." />
+    <meta name="twitter:image" content="assets/og-banner.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#inicio" aria-label="Stark Solutions — voltar ao início">
+          <span class="brand-mark"><img src="assets/logo-mark-sm.webp" alt="" width="40" height="40" /></span>
+          <span class="brand-name">STARK <span>SOLUTIONS</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Seções da página">
+          <a href="#servicos">Serviços</a>
+          <a href="#processo">Processo</a>
+          <a href="#marca">A marca</a>
+        </nav>
+        <a class="btn btn-primary" href="#briefing">Iniciar projeto</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu de navegação">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav aria-label="Menu mobile">
+          <a href="#servicos">Serviços</a>
+          <a href="#processo">Processo</a>
+          <a href="#marca">A marca</a>
+          <a href="#briefing">Montar briefing</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">APPS • SITES • SISTEMAS ERP</p>
+            <h1>Tecnologia <strong>sob medida</strong> para a sua empresa <span class="accent">crescer</span>.</h1>
+            <p class="hero-sub">
+              A Stark Solutions desenvolve aplicativos, sites e sistemas de gestão
+              pensados para a realidade do seu negócio — do primeiro esboço à entrega,
+              com design moderno, desempenho e suporte próximo.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#briefing">Montar meu briefing</a>
+              <a class="btn btn-ghost" href="#servicos">Conhecer os serviços</a>
+            </div>
+            <ul class="hero-points">
+              <li>Projeto sob medida</li>
+              <li>Design moderno</li>
+              <li>Suporte após a entrega</li>
+            </ul>
+          </div>
+          <div class="stage">
+            <div class="stage-frame">
+              <video id="abertura" poster="assets/abertura-poster.jpg"
+                     autoplay muted loop playsinline preload="auto"
+                     aria-label="Vídeo de abertura da Stark Solutions: o símbolo orbital se forma em torno do núcleo azul">
+                <source src="assets/abertura.mp4" type="video/mp4" />
+              </video>
+              <div class="stage-controls">
+                <button class="stage-btn" id="btn-play" type="button" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                  <span>Pausar</span>
+                </button>
+                <button class="stage-btn" id="btn-som" type="button" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                  <span>Som</span>
+                </button>
+                <button class="stage-btn" id="btn-replay" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                  <span>Rever</span>
+                </button>
+              </div>
+            </div>
+            <p class="stage-caption">A IDENTIDADE STARK SOLUTIONS</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVIÇOS -->
+      <section id="servicos">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">O QUE FAZEMOS</p>
+            <h2>Três frentes, <strong>um só padrão</strong>: qualidade em cada detalhe.</h2>
+            <p>Seja para colocar sua empresa no celular do cliente, na primeira página da busca ou no controle total da operação. Clique em qualquer frente ou recurso para pré-preencher seu briefing.</p>
+          </div>
+
+          <article class="service">
+            <div class="service-num" aria-hidden="true">01</div>
+            <div>
+              <h3>Aplicativos</h3>
+              <p class="service-desc">
+                Apps rápidos e intuitivos para Android e iOS, com a identidade da sua marca.
+                Do aplicativo para clientes ao app interno da sua equipe, cuidamos de tudo:
+                design, desenvolvimento e publicação nas lojas.
+              </p>
+              <p class="service-ideal"><strong>Ideal para</strong> quem quer atender, vender e fidelizar pelo celular.</p>
+              <button class="service-action" type="button" data-select-tipo="app">Montar briefing de Aplicativo →</button>
+            </div>
+            <ul class="tags">
+              <li><button class="tag-btn" type="button" data-select-tipo="app">Android e iOS</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="app" data-select-recurso="Login de usuários">Área do cliente</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="app" data-select-recurso="Notificações push">Notificações push</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="app" data-select-recurso="Pagamentos e Pix">Pagamentos e Pix</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="app" data-select-recurso="GPS e rotas">GPS e rotas</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="app" data-select-recurso="Publicação nas lojas">Publicação nas lojas</button></li>
+            </ul>
+          </article>
+
+          <article class="service">
+            <div class="service-num" aria-hidden="true">02</div>
+            <div>
+              <h3>Sites</h3>
+              <p class="service-desc">
+                Sites institucionais, landing pages e lojas virtuais com visual profissional,
+                carregamento rápido e estrutura preparada para aparecer no Google — a vitrine
+                digital que a sua empresa merece.
+              </p>
+              <p class="service-ideal"><strong>Ideal para</strong> quem quer presença digital forte e mais clientes chegando.</p>
+              <button class="service-action" type="button" data-select-tipo="site">Montar briefing de Site →</button>
+            </div>
+            <ul class="tags">
+              <li><button class="tag-btn" type="button" data-select-tipo="site" data-select-recurso="Página institucional">Site institucional</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="site" data-select-recurso="Landing page">Landing pages</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="site" data-select-recurso="Loja virtual">Loja virtual</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="site" data-select-recurso="SEO">SEO</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="site">Responsivo</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="site">Alta performance</button></li>
+            </ul>
+          </article>
+
+          <article class="service">
+            <div class="service-num" aria-hidden="true">03</div>
+            <div>
+              <h3>Sistemas ERP</h3>
+              <p class="service-desc">
+                Sistemas de gestão sob medida para organizar financeiro, estoque, vendas e
+                equipes em um só lugar — sem planilhas soltas e sem pagar por módulos que
+                você não usa. Relatórios claros para decidir com segurança.
+              </p>
+              <p class="service-ideal"><strong>Ideal para</strong> quem quer controle da operação e menos retrabalho.</p>
+              <button class="service-action" type="button" data-select-tipo="erp">Montar briefing de Sistema ERP →</button>
+            </div>
+            <ul class="tags">
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Financeiro">Financeiro</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Estoque">Estoque</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Vendas e pedidos">Vendas e pedidos</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Relatórios">Relatórios</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Controle de usuários">Multiusuário</button></li>
+              <li><button class="tag-btn" type="button" data-select-tipo="erp" data-select-recurso="Integrações">Integrações</button></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROCESSO -->
+      <section id="processo" class="alt">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">COMO TRABALHAMOS</p>
+            <h2>Do primeiro papo à entrega, <strong>sem surpresas</strong>.</h2>
+            <p>Um processo claro, com você acompanhando cada etapa e sabendo exatamente o que vem a seguir.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span class="step-dot" aria-hidden="true"></span>
+              <span class="step-num">ETAPA 01</span>
+              <h3>Descoberta e escopo</h3>
+              <p>Entendemos seu negócio, seus objetivos e o que o produto precisa fazer. Você recebe uma proposta clara, com prazos e investimento.</p>
+            </div>
+            <div class="step">
+              <span class="step-dot" aria-hidden="true"></span>
+              <span class="step-num">ETAPA 02</span>
+              <h3>Design e protótipo</h3>
+              <p>Você vê e aprova as telas antes de qualquer linha de código — cores, fluxos e a experiência completa do usuário.</p>
+            </div>
+            <div class="step">
+              <span class="step-dot" aria-hidden="true"></span>
+              <span class="step-num">ETAPA 03</span>
+              <h3>Desenvolvimento</h3>
+              <p>Construímos com tecnologia atual e testes em cada entrega parcial, para você acompanhar o produto tomando forma.</p>
+            </div>
+            <div class="step">
+              <span class="step-dot" aria-hidden="true"></span>
+              <span class="step-num">ETAPA 04</span>
+              <h3>Entrega e evolução</h3>
+              <p>Publicamos, treinamos sua equipe e seguimos ao seu lado com suporte e melhorias contínuas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIFERENCIAIS -->
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">POR QUE A STARK</p>
+            <h2>Um parceiro de tecnologia, <strong>não só um fornecedor</strong>.</h2>
+          </div>
+          <div class="diffs">
+            <div class="diff">
+              <h3>Sob medida de verdade</h3>
+              <p>Nada de modelos prontos adaptados às pressas. Cada projeto nasce da sua operação, das suas regras e dos seus clientes.</p>
+            </div>
+            <div class="diff">
+              <h3>Do início ao suporte</h3>
+              <p>Você fala com quem projeta e constrói o seu produto — e continua falando depois da entrega, quando surgirem novas ideias.</p>
+            </div>
+            <div class="diff">
+              <h3>Tecnologia atual e escalável</h3>
+              <p>Construímos sobre bases modernas e seguras, prontas para crescer junto com a sua empresa sem precisar recomeçar.</p>
+            </div>
+            <div class="diff">
+              <h3>Transparência em cada etapa</h3>
+              <p>Escopo, prazos e investimento claros desde a proposta, com entregas parciais que você pode testar e aprovar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- A MARCA -->
+      <section id="marca" class="alt">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">A MARCA</p>
+            <h2>Anéis em órbita, <strong>um núcleo de energia</strong>.</h2>
+            <p>O símbolo da Stark Solutions representa tecnologia em movimento: precisão, conexão e um centro que mantém tudo funcionando — como os sistemas que construímos para os nossos clientes.</p>
+          </div>
+          <div class="brand-grid">
+            <figure class="brand-card dark">
+              <button class="brand-card-trigger" type="button"
+                      data-lightbox-src="assets/banner-dark.webp"
+                      data-lightbox-alt="Banner da Stark Solutions: símbolo orbital azul ao lado do nome e da assinatura Apps, Sites e Sistemas ERP, sobre fundo grafite"
+                      data-lightbox-caption="ASSINATURA PRINCIPAL — FUNDO ESCURO"
+                      aria-label="Ampliar assinatura principal em fundo escuro">
+                <img src="assets/banner-dark.webp" alt="Banner da Stark Solutions: símbolo orbital azul ao lado do nome e da assinatura Apps, Sites e Sistemas ERP, sobre fundo grafite" loading="lazy" width="2288" height="1088" />
+              </button>
+              <figcaption>
+                <span>ASSINATURA PRINCIPAL — FUNDO ESCURO</span>
+                <span class="brand-zoom-hint">AMPLIAR</span>
+              </figcaption>
+            </figure>
+            <figure class="brand-card light">
+              <button class="brand-card-trigger" type="button"
+                      data-lightbox-src="assets/banner-light.webp"
+                      data-lightbox-alt="Logo da Stark Solutions em versão clara: símbolo orbital sobre fundo branco, com o nome e a assinatura Apps, Sites e Sistemas ERP"
+                      data-lightbox-caption="VERSÃO CLARA — DOCUMENTOS E PROPOSTAS"
+                      aria-label="Ampliar logo em versão clara">
+                <img src="assets/banner-light.webp" alt="Logo da Stark Solutions em versão clara: símbolo orbital sobre fundo branco, com o nome e a assinatura Apps, Sites e Sistemas ERP" loading="lazy" width="1600" height="1600" />
+              </button>
+              <figcaption>
+                <span>VERSÃO CLARA — DOCUMENTOS E PROPOSTAS</span>
+                <span class="brand-zoom-hint">AMPLIAR</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- BRIEFING -->
+      <section id="briefing">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">VAMOS CONSTRUIR?</p>
+            <h2>Monte o briefing do <strong>seu projeto</strong> em menos de um minuto.</h2>
+            <p>Escolha o tipo de produto e os recursos que você imagina. Ao final, envie o projeto direto para a equipe da Stark Solutions pelos botões de WhatsApp e e-mail — a mensagem já vai preenchida.</p>
+          </div>
+
+          <div class="brief-grid">
+            <div>
+              <div class="field">
+                <p class="field-label">1 · O QUE VOCÊ QUER CRIAR?</p>
+                <div class="choice-row" id="tipo-row" role="group" aria-label="Tipo de projeto">
+                  <button class="choice" type="button" data-tipo="app" aria-pressed="true">Aplicativo</button>
+                  <button class="choice" type="button" data-tipo="site" aria-pressed="false">Site</button>
+                  <button class="choice" type="button" data-tipo="erp" aria-pressed="false">Sistema ERP</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <p class="field-label">2 · QUAIS RECURSOS FAZEM SENTIDO?</p>
+                <div class="choice-row" id="recursos-row" role="group" aria-label="Recursos desejados"></div>
+              </div>
+
+              <div class="field">
+                <p class="field-label">3 · QUAL É O PRAZO IDEAL?</p>
+                <div class="choice-row" id="prazo-row" role="group" aria-label="Prazo ideal">
+                  <button class="choice" type="button" data-prazo="O quanto antes" aria-pressed="false">O quanto antes</button>
+                  <button class="choice" type="button" data-prazo="1 a 3 meses" aria-pressed="true">1 a 3 meses</button>
+                  <button class="choice" type="button" data-prazo="Sem pressa, quero planejar bem" aria-pressed="false">Sem pressa</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="campo-nome" style="display:block">4 · SEU NOME OU EMPRESA (OPCIONAL)</label>
+                <input class="text-input" id="campo-nome" type="text" placeholder="Ex.: Maria — Loja Central" autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="campo-ideia" style="display:block">5 · CONTE UM POUCO DA IDEIA (OPCIONAL)</label>
+                <textarea class="text-input" id="campo-ideia" rows="3" placeholder="Ex.: Quero que meus clientes façam pedidos pelo app e paguem via Pix."></textarea>
+              </div>
+
+              <div class="send-step">
+                <p class="field-label">6 · ENVIAR O PROJETO</p>
+                <p>Preencheu? Agora envie o briefing para a equipe da Stark Solutions. Toque em um botão para abrir o WhatsApp (ou o e-mail) com a mensagem já preenchida — é só confirmar o envio. Se o aplicativo não abrir, use as opções logo abaixo dos botões.</p>
+                <div class="send-actions">
+                  <a class="btn btn-whatsapp" id="btn-wa-1b" href="https://api.whatsapp.com/send?phone=5562999379260" target="_blank" rel="noopener noreferrer" aria-label="Enviar o projeto pelo WhatsApp para (62) 99937-9260">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    <span>Enviar no WhatsApp · (62) 99937-9260</span>
+                    <span class="send-check" aria-hidden="true">✓</span>
+                  </a>
+                  <a class="btn btn-whatsapp" id="btn-wa-2b" href="https://api.whatsapp.com/send?phone=5562998772449" target="_blank" rel="noopener noreferrer" aria-label="Enviar o projeto pelo WhatsApp para (62) 99877-2449">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    <span>Enviar no WhatsApp · (62) 99877-2449</span>
+                    <span class="send-check" aria-hidden="true">✓</span>
+                  </a>
+                  <a class="btn btn-email" id="btn-email-b" href="mailto:flowixsheva@gmail.com" aria-label="Enviar o projeto por e-mail para flowixsheva@gmail.com">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                    <span>Enviar por e-mail · flowixsheva@gmail.com</span>
+                    <span class="send-check" aria-hidden="true">✓</span>
+                  </a>
+                </div>
+
+                <div class="send-fallback">
+                  <p class="send-fallback-title">O aplicativo não abriu?</p>
+                  <p>Sem problema: abra pelo Gmail no navegador, copie a mensagem do projeto e cole direto na conversa, ou use o menu de compartilhamento do celular.</p>
+                  <div class="fallback-actions">
+                    <a class="btn btn-ghost" id="btn-gmail-b" href="https://mail.google.com/mail/?view=cm&fs=1&to=flowixsheva@gmail.com" target="_blank" rel="noopener noreferrer">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                      <span>Abrir no Gmail (navegador)</span>
+                    </a>
+                    <button class="btn btn-ghost" type="button" data-copy-briefing>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                      <span>Copiar a mensagem do projeto</span>
+                    </button>
+                    <button class="btn btn-whatsapp js-share" type="button" hidden>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                      <span>Enviar pelo celular (escolher o WhatsApp)</span>
+                    </button>
+                  </div>
+                  <ul class="contact-list">
+                    <li>
+                      <span>WhatsApp · (62) 99937-9260</span>
+                      <button class="mini-copy" type="button" data-copy="+55 62 99937-9260"><span>Copiar número</span></button>
+                    </li>
+                    <li>
+                      <span>WhatsApp · (62) 99877-2449</span>
+                      <button class="mini-copy" type="button" data-copy="+55 62 99877-2449"><span>Copiar número</span></button>
+                    </li>
+                    <li>
+                      <span>E-mail · flowixsheva@gmail.com</span>
+                      <button class="mini-copy" type="button" data-copy="flowixsheva@gmail.com"><span>Copiar e-mail</span></button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="brief-out">
+              <div class="brief-out-head">
+                <h3>Seu briefing</h3>
+                <button class="brief-reset" id="btn-reset-briefing" type="button">Limpar</button>
+              </div>
+              <p class="brief-text" id="brief-text" aria-live="polite"></p>
+              <p class="send-intro"><strong>Envie seu projeto para a equipe</strong> nos três canais abaixo. Cada botão abre o aplicativo com o briefing já preenchido — é só confirmar o envio.</p>
+              <div class="send-actions">
+                <a class="btn btn-whatsapp" id="btn-wa-1" href="https://api.whatsapp.com/send?phone=5562999379260" target="_blank" rel="noopener noreferrer" aria-label="Enviar briefing pelo WhatsApp para (62) 99937-9260">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>Enviar no WhatsApp · (62) 99937-9260</span>
+                  <span class="send-check" aria-hidden="true">✓</span>
+                </a>
+                <a class="btn btn-whatsapp" id="btn-wa-2" href="https://api.whatsapp.com/send?phone=5562998772449" target="_blank" rel="noopener noreferrer" aria-label="Enviar briefing pelo WhatsApp para (62) 99877-2449">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>Enviar no WhatsApp · (62) 99877-2449</span>
+                  <span class="send-check" aria-hidden="true">✓</span>
+                </a>
+                <a class="btn btn-email" id="btn-email" href="mailto:flowixsheva@gmail.com" aria-label="Enviar briefing por e-mail para flowixsheva@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  <span>Enviar por e-mail · flowixsheva@gmail.com</span>
+                  <span class="send-check" aria-hidden="true">✓</span>
+                </a>
+              </div>
+              <p class="send-progress" id="send-progress" aria-live="polite">0 de 3 canais abertos</p>
+              <div class="fallback-actions">
+                <a class="btn btn-ghost" id="btn-gmail" href="https://mail.google.com/mail/?view=cm&fs=1&to=flowixsheva@gmail.com" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  <span>Abrir no Gmail (navegador)</span>
+                </a>
+                <button class="btn btn-ghost" type="button" data-copy-briefing>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copiar a mensagem do projeto</span>
+                </button>
+                <button class="btn btn-whatsapp js-share" type="button" hidden>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                  <span>Enviar pelo celular (escolher o WhatsApp)</span>
+                </button>
+              </div>
+              <p class="brief-note">Depois do envio, respondemos com os próximos passos e uma proposta para o seu projeto.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <a class="brand" href="#inicio" aria-label="Stark Solutions — voltar ao início">
+          <span class="brand-mark"><img src="assets/logo-mark-sm.webp" alt="" width="40" height="40" /></span>
+          <span class="brand-name">STARK <span>SOLUTIONS</span></span>
+        </a>
+        <p class="footer-tag">APPS • SITES • SISTEMAS ERP</p>
+        <p class="footer-copy">© <span id="ano">2027</span> Stark Solutions. Tecnologia sob medida para empresas que querem crescer.</p>
+      </div>
+    </footer>
+
+    <!-- Lightbox de visualização da marca -->
+    <div class="lightbox" id="brand-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+      <div class="lightbox-inner">
+        <img id="lightbox-img" src="" alt="" />
+        <div class="lightbox-bar">
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+          <button class="lightbox-close" id="lightbox-close" type="button">Fechar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
